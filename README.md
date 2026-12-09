@@ -274,14 +274,6 @@ Kali Linux • Virtualization
 
 ---
 
-## 📊 Contribution Graph
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=aswanthikaav2024&theme=tokyo-night"/>
-</p>
-
----
-
 ## 🌱 Currently Learning
 
 - Advanced React.js and Node.js
