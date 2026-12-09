@@ -265,15 +265,6 @@ Kali Linux • Virtualization
 
 ---
 
-## 📈 GitHub Statistics
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=aswanthikaav2024&show_icons=true&theme=tokyonight" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aswanthikaav2024&layout=compact&theme=tokyonight" height="165"/>
-</p>
-
----
-
 ## 🌱 Currently Learning
 
 - Advanced React.js and Node.js
